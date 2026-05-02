@@ -1,0 +1,96 @@
+/* ===== FONDO ROMÁNTICO ===== */
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: radial-gradient(circle at center,
+      #000000 0%,
+      #2a7d9b 40%,
+      #efefef 100%);
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+/* ===== ENCABEZADO ===== */
+header h1 {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 2.3em;
+  color: #ff2b82;
+  text-shadow: 0 0 10px rgba(255, 0, 100, 0.5);
+}
+
+/* ===== VIDEO CENTRADO CON EFECTOS ===== */
+.video-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+#video-final {
+  width: 90%;
+  max-width: 450px;
+  border-radius: 22px;
+  border: 3px solid #ff4fa8;
+
+  /* 🔥 Brillo pulsante */
+  animation: glow 2s infinite alternate;
+
+  /* 🔥 Sombra hermosa */
+  box-shadow: 0 0 25px rgba(255, 0, 120, 0.8);
+}
+
+@keyframes glow {
+  0% { box-shadow: 0 0 15px rgba(255, 0, 150, 0.4); }
+  100% { box-shadow: 0 0 35px rgba(255, 0, 150, 0.9); }
+}
+
+/* ===== TARJETAS ELEGANTES ===== */
+.card-container {
+  width: 90%;
+  max-width: 380px;
+  margin: 25px auto;
+  padding: 20px;
+
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
+
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+
+  /* 🔥 Animación suave al aparecer */
+  animation: fade 0.5s ease-out;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.card {
+  text-align: center;
+}
+
+.card h2 {
+  color: #ff2b82;
+  text-shadow: 0 0 5px rgba(255, 0, 130, 0.5);
+}
+
+.card img, 
+.card video {
+  width: 100%;
+  border-radius: 12px;
+  margin-top: 15px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.4);
+
+  /* 🔥 Efecto 3D al pasar el mouse */
+  transition: transform 0.3s;
+}
+
+.card img:hover,
+.card video:hover {
+  transform:
+}

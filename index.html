@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>PARA MI EL AMOR DE MI VIDA 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="lockScreen">
+    <img src="imagenes/amorcito.jpg" class="foto">
+
+    <h2>Ingresa la contraseña 🔐</h2>
+
+    <input type="password" id="passInput" maxlength="6" placeholder="••••••">
+    <button onclick="verificarClave()">Entrar</button>
+
+    <p id="errorMsg"></p>
+</div>
+
+  <div class="message">
+  Hola, mi mamacita preciosa 💖<br><br>
+
+Este pequeño detalle es solo para ti… ✨  
+Porque hay cosas que a veces no sé decir en palabras,  
+pero quiero que las sientas con el corazón 💞.<br><br>
+
+Desde que llegaste a mi vida, todo empezó a tener más sentido…  
+y poco a poco te convertiste en alguien muy especial para mí ❤️.<br><br>
+
+Así que mira este video hasta el final…  
+porque todo esto es para ti 💕
+
+  Gracias por existir, agradesco un monton por haberte conocido 💖. <br><br>
+
+</div>
+
+    <audio id="musica" src="audio.mp3/Leo Dan - Pídeme la Luna  Letra.mp3" autoplay loop></audio>
+  <button class="next-button" onclick="location.href='te-amo.html'">Siguiente Detalle 💘</button>
+  <canvas id="fireworks"></canvas>
+  <script src="script.js"></script>
+</body>
+<script>
+function verificarClave() {
+    const claveCorrecta = "020126";
+    const ingresada = document.getElementById("passInput").value;
+
+    if (ingresada === claveCorrecta) {
+        document.getElementById("lockScreen").style.display = "none";
+    } else {
+        document.getElementById("errorMsg").textContent = "Contraseña incorrecta 💔";
+    }
+}
+</script>
+
+</html>

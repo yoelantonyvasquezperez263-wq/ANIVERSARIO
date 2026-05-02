@@ -1,0 +1,47 @@
+body {
+  background-color: black;
+  margin: 0;
+  padding: 0;
+  color: white;
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+  overflow-y: auto; /* permite scroll */
+}
+
+/* CONTENEDOR DEL TEXTO */
+.text-container {
+  max-width: 90%;
+  width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  color: pink;
+  font-size: 1.4em;
+  line-height: 1.5em;
+  text-shadow: 0 0 10px pink;
+  border-radius: 10px;
+}
+
+/* EL CANVAS ABAJO */
+canvas {
+  display: block;
+  margin: 20px auto;
+  border: 2px solid pink;
+  background-color: #111;
+}
+
+.next-button {
+  display: block;
+  margin: 20px auto;
+  padding: 15px 30px;
+  font-size: 1.5em;
+  background-color: #ff4081;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(255, 0, 0, 0.6);
+}
+
+.next-button:hover {
+  background-color: #e91e63;
+}
